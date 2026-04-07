@@ -1,0 +1,15 @@
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\bin\Debug\Calcular areas.exe.config
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\bin\Debug\Calcular areas.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\bin\Debug\Calcular areas.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular areas.csproj.AssemblyReference.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.Frmcuadrado.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.Properties.Resources.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular areas.csproj.GenerateResource.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular areas.csproj.CoreCompileInputs.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular areas.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular areas.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.areatrapecio.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.arearombo.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.arearectangulo.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.areapoligono.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Calcular areas\Calcular areas\obj\Debug\Calcular_areas.areacirculo.resources
